@@ -1,0 +1,11 @@
+OU names and their purpose: 
+1) Finance: Finance manages financial records and transactions.
+2) HR: handles recruitment and employee relations.
+3) IT: manages technology and support.
+4) Operations: focused on business activities.
+
+Security groups and their purpose:
+1) Finance-Users: grants RBAC access to Finance shared drives, financial records, and payroll resources.
+2) HR-Users: Grants RBAC access to HR employee records, onboarding files, and benefits resources for HR staff.
+3) IT-Users: Grants RBAC access to service desk tools, infrastructure management, and IT support resources.
+4) Operations-Users: Grants RBAC access to scheduling apps and operations shares.
