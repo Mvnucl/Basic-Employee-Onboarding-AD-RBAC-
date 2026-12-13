@@ -1,0 +1,26 @@
+Total users created: 15
+Date completed: 12/10/2026
+Security group assignment: Confirmed all 15 users assigned to their corresponding security groups
+
+Finance (OU=Finance,DC=NMG,DC=com | Group: Finance-Users):
+- David Chen | Username (SAMAccountName): dchen | UPN: dchen@NMG.com | Job Title: Finance Manager | Department: Finance
+- Karen Mills | Username (SAMAccountName): kmills | UPN: kmills@NMG.com | Job Title: Finance Analyst | Department: Finance
+- Robert Hayes | Username (SAMAccountName): rhayes | UPN: rhayes@NMG.com | Job Title: Payroll Specialist | Department: Finance
+- Lisa Park | Username (SAMAccountName): lpark | UPN: lpark@NMG.com | Job Title: Accounts Payable | Department: Finance
+
+HR (OU=HR,DC=NMG,DC=com | Group: HR-Users):
+- Sandra Torres | Username (SAMAccountName): storres | UPN: storres@NMG.com | Job Title: HR Manager | Department: HR
+- James Whitfield | Username (SAMAccountName): jwhitfield | UPN: jwhitfield@NMG.com | Job Title: HR Recruiter | Department: HR
+- Michelle Grant | Username (SAMAccountName): mgrant | UPN: mgrant@NMG.com | Job Title: Benefits Coordinator | Department: HR
+
+IT (OU=IT,DC=NMG,DC=com | Group: IT-Users):
+- Marcus Johnson | Username (SAMAccountName): mjohnson | UPN: mjohnson@NMG.com | Job Title: IT Administrator | Department: IT
+- Priya Patel | Username (SAMAccountName): ppatel | UPN: ppatel@NMG.com | Job Title: Security Analyst | Department: IT
+- Tyler Brooks | Username (SAMAccountName): tbrooks | UPN: tbrooks@NMG.com | Job Title: Help Desk Technician | Department: IT
+- Aisha Coleman | Username (SAMAccountName): acoleman | UPN: acoleman@NMG.com | Job Title: Systems Engineer | Department: IT
+
+Operations (OU=Operations,DC=NMG,DC=com | Group: Operations-Users):
+- Brian Foster | Username (SAMAccountName): bfoster | UPN: bfoster@NMG.com | Job Title: Operations Manager | Department: Operations
+- Jane Cooper | Username (SAMAccountName): jcooper | UPN: jcooper@NMG.com | Job Title: Operations Coordinator | Department: Operations
+- Carlos Rivera | Username (SAMAccountName): crivera | UPN: crivera@NMG.com | Job Title: Facilities Supervisor | Department: Operations
+- Natalie Ross | Username (SAMAccountName): nross | UPN: nross@NMG.com | Job Title: Scheduling Coordinator | Department: Operations
